@@ -30,6 +30,7 @@
 
   <!-- Items that are only added when building the NuGet package -->
   <ItemGroup Condition=" '$(_IsPacking)' == 'true' ">
+    <PackageReference Include="System.Net.Http" Version="4.3.4" />
     <None Include=".\README.md" Pack="true" PackagePath="README.md" />
     <None Include="..\AwsIcon.png" Pack="true" PackagePath="\" />
   </ItemGroup>
